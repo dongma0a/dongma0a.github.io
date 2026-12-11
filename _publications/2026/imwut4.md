@@ -18,7 +18,7 @@ authors:
   - Pengfei Hu
   - Jun Luo
 links:
-  #Paper: https://dl.acm.org/doi/10.1145/3810216
+  Paper: https://dl.acm.org/doi/10.1145/3831970
   #Code: https://github.com/dongma0a/SolarGest_Modelling
   #Dataset: https://github.com/LaserHu/PPG-Sport
 ---
