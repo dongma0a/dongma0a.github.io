@@ -18,7 +18,7 @@ authors:
   - Archan Misra
   - <strong>Dong Ma</strong>†
 links:
-  #Paper: https://dl.acm.org/doi/10.1145/3810216
-  #Code: https://github.com/dongma0a/SolarGest_Modelling
+  Paper: https://dl.acm.org/doi/10.1145/3832019
+  Code: https://github.com/manhph2211/PPG-IDR
   #Dataset: https://github.com/LaserHu/PPG-Sport
 ---
