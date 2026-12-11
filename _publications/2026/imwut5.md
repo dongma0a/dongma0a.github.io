@@ -18,7 +18,7 @@ authors:
   - Ezio Preatoni
   - Cecilia Mascolo
 links:
-  #Paper: https://dl.acm.org/doi/10.1145/3810216
+  Paper: https://dl.acm.org/doi/10.1145/3831649
   #Code: https://github.com/dongma0a/SolarGest_Modelling
   #Dataset: https://github.com/LaserHu/PPG-Sport
 ---
