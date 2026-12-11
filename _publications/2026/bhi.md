@@ -13,7 +13,7 @@ authors:
   - Archan Misra
   - <strong>Dong Ma</strong>†
 links:
-  #Paper: https://
+  Paper: https://openreview.net/pdf?id=46P4uVl1DY
   #Code: https://github.com/manhph2211/Cheap2Chic
   #Dataset: https://www.kaggle.com/datasets/dongma878/clearspeech
 ---
